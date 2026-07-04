@@ -1,0 +1,19 @@
+experimentName: ML-Model-Optimization
+
+searchSpaceFile: search_space.json
+
+trialCommand: python src/train.py
+
+trialCodeDirectory: .
+
+trialConcurrency: 1
+
+maxExperimentDuration: 30m
+
+maxTrialNumber: 10
+
+tuner:
+  name: TPE
+
+trainingService:
+  platform: local
