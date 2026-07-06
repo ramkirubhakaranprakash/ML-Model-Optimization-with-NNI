@@ -1,0 +1,11 @@
+Machine Learning Model Optimization using Microsoft NNI
+============================================================
+
+Model Accuracy : 0.964912
+
+Best Hyperparameters
+------------------------------
+n_estimators: 100
+max_depth: 10
+criterion: gini
+min_samples_split: 2
